@@ -97,11 +97,16 @@ export function SiteHeader({ onListProperty }: { onListProperty?: () => void }) 
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,border-color] duration-500 ${
           dark
-            ? 'border-b border-white/0 bg-gradient-to-b from-[#0B1220]/60 to-transparent'
+            ? 'border-b border-transparent bg-transparent'
             : 'border-b border-[#B0834A]/20 bg-[#F7F3EC]/95 shadow-[0_8px_30px_-22px_rgba(21,33,58,0.45)] backdrop-blur-md'
         }`}
       >
-        <div className={`mx-auto grid max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-4 transition-[height] duration-500 sm:px-8 ${scrolled ? 'h-16' : 'h-[84px]'}`}>
+        {/* Over imagery: a soft shade that fades into the photo — no hard edge or line under the logo */}
+        <div
+          aria-hidden
+          className={`pointer-events-none absolute inset-x-0 top-0 -z-10 h-[160%] bg-[linear-gradient(180deg,rgba(11,18,32,0.6)_0%,rgba(11,18,32,0.28)_55%,rgba(11,18,32,0)_100%)] transition-opacity duration-500 ${dark ? 'opacity-100' : 'opacity-0'}`}
+        />
+        <div className={`mx-auto grid max-w-7xl grid-cols-[1fr_auto_1fr] items-center px-4 transition-[height] duration-500 sm:px-8 ${scrolled ? 'h-16' : 'h-[88px]'}`}>
           {/* Left: navigation (desktop) / menu (mobile) */}
           <nav aria-label="Main" className="hidden items-center gap-9 lg:flex">
             {NAV.map(l => {
@@ -140,7 +145,7 @@ export function SiteHeader({ onListProperty }: { onListProperty?: () => void }) 
 
           {/* Centre: logo */}
           <Link href="/" aria-label="Tharaga Estates — home" className="justify-self-center">
-            <TharagaWordmark tone={dark ? 'ivory' : 'navy'} height={scrolled ? 46 : 60} priority />
+            <TharagaWordmark tone={dark ? 'ivory' : 'navy'} height={scrolled ? 44 : 56} priority />
           </Link>
 
           {/* Right: account + primary action */}

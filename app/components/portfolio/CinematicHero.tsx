@@ -52,7 +52,7 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
         {/* Legibility only where the copy sits — a soft shade, not a wall, so the light still reads */}
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(120%_70%_at_0%_70%,rgba(11,18,32,0.55),transparent_70%)] lg:bg-[linear-gradient(90deg,rgba(11,18,32,0.62)_0%,rgba(11,18,32,0.38)_34%,rgba(11,18,32,0.08)_56%,transparent_68%)]" />
         <Grain opacity={0.16} />
-        <div aria-hidden className="pointer-events-none absolute inset-3 border border-[#E6C9A0]/15 sm:inset-5" />
+        <div aria-hidden className="pointer-events-none absolute inset-x-3 bottom-3 top-1.5 border border-[#E6C9A0]/15 sm:inset-x-5 sm:bottom-5 sm:top-2" />
 
         <motion.div
           style={{ opacity: fade }}

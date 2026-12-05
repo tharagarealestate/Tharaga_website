@@ -607,7 +607,7 @@ export function PropertyDossier({ mandate }: { mandate: Mandate }) {
             />
           </div>
         ) : null}
-        <div aria-hidden className="pointer-events-none absolute inset-4 border border-[#E6C9A0]/15 sm:inset-6" />
+        <div aria-hidden className="pointer-events-none absolute inset-x-4 bottom-4 top-1.5 border border-[#E6C9A0]/15 sm:inset-x-6 sm:bottom-6 sm:top-2" />
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
           <motion.div style={{ y: textY, opacity: textO }} className="lg:col-span-7">

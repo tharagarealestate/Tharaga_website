@@ -200,6 +200,70 @@ export const MANDATES: Mandate[] = [
 
   // ── LAND ─────────────────────────────────────────────────────────
   {
+    slug: 'achampudur-192-acres',
+    name: '192-Acre Land Block, Achampudur',
+    category: 'land',
+    location: 'Achampudur',
+    region: 'Tenkasi District',
+    tagline: 'Scale near the grid, at the foot of the Ghats.',
+    teaser:
+      'About 192 acres across three parcels at Achampudur, Tenkasi district — roughly 9.5 km from the nearest substation.',
+    story:
+      'A newly mandated block of about 192 acres at Achampudur in Tenkasi district, held across three parcels at the edge of the Western Ghats foothills. It sits roughly 9.5 km in a straight line from the nearest substation — closer to evacuation than most blocks of this size in south Tamil Nadu. Offered for outright sale; the parcel map and KML are shared with verified buyers.',
+    stats: ['~192 acres', '3 parcels', '~9.5 km to substation'],
+    highlights: [
+      'About 192 acres across three parcels',
+      'Roughly 9.5 km (straight line) from the nearest substation',
+      'Foothills of the Western Ghats, Tenkasi district',
+      'Outright sale',
+    ],
+    idealFor: 'Renewable developers · Corporate land banks · Long-horizon investors',
+    badge: { kind: 'scarcity', label: 'New Mandate' },
+    featured: true,
+    plate: { caption: '192 ACRES', tone: 'navy' },
+    acres: 192,
+    facts: [
+      { label: 'Extent', value: 'About 192 acres' },
+      { label: 'Parcels', value: 'Three' },
+      { label: 'Village', value: 'Achampudur, Tenkasi district' },
+      { label: 'Nearest substation', value: '~9.5 km, straight line' },
+      { label: 'Transaction', value: 'Outright sale' },
+    ],
+    dossier: ['Parcel map and KML for Google Earth', 'Substation route and distance', 'Guided site visit'],
+  },
+  {
+    slug: 'keerapakkam-sh58-land',
+    name: 'Highway Land, Keerapakkam',
+    category: 'land',
+    location: 'Keerapakkam · SH-58',
+    region: 'Chengalpattu District',
+    tagline: 'Open land on the road to Thirukazhukundram.',
+    teaser:
+      'Farmland fronting SH-58, the Chengalpattu – Thirukazhukundram road, about 10 km from Chengalpattu town.',
+    story:
+      'A new mandate at Keerapakkam village in Thirukazhukundram taluk: flat, open farmland that meets SH-58, the state highway between Chengalpattu and Thirukazhukundram. Chengalpattu town is about 10 km away. The land has an EB supply line across it and wells on site. The extent and boundary are confirmed against the survey sketch with every serious buyer.',
+    stats: ['SH-58 frontage', '~10 km to Chengalpattu', 'New mandate'],
+    highlights: [
+      'Meets SH-58, Chengalpattu – Thirukazhukundram road',
+      'About 10 km from Chengalpattu town',
+      'EB power line on the land',
+      'Wells on site',
+    ],
+    idealFor: 'Farmhouse and plotted development · Highway-side investors',
+    badge: { kind: 'scarcity', label: 'New Mandate' },
+    featured: true,
+    plate: { caption: 'SH-58', tone: 'ivory' },
+    facts: [
+      { label: 'Village', value: 'Keerapakkam, Thirukazhukundram taluk' },
+      { label: 'Road', value: 'Frontage on SH-58' },
+      { label: 'Chengalpattu town', value: 'About 10 km' },
+      { label: 'Power', value: 'EB line on the land' },
+      { label: 'Water', value: 'Wells on site' },
+      { label: 'Extent', value: 'Confirmed on enquiry' },
+    ],
+    dossier: ['Survey sketch with the land marked', 'Exact location pin', 'Site visit'],
+  },
+  {
     slug: 'valukkalotti-464-acres',
     name: '464-Acre Contiguous Block, Valukkalotti',
     category: 'land',

@@ -71,7 +71,7 @@ export function PortfolioExplorer() {
     <>
       {/* ── Masthead ─────────────────────────────────────────────── */}
       <header className="relative overflow-hidden bg-[#15213A] text-[#F7F3EC] pt-40 pb-20 sm:pt-48 sm:pb-24">
-        <div aria-hidden className="pointer-events-none absolute inset-4 sm:inset-6 border border-[#E6C9A0]/15" />
+        <div aria-hidden className="pointer-events-none absolute inset-x-4 bottom-4 top-1.5 border border-[#E6C9A0]/15 sm:inset-x-6 sm:bottom-6 sm:top-2" />
         <div className="relative max-w-7xl mx-auto px-6 sm:px-10 grid gap-12 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
             <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, ease: EASE }}>

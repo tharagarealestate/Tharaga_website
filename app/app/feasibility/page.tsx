@@ -23,7 +23,7 @@ export default function FeasibilityPage() {
       <SmoothScroll />
       <SiteHeader />
       <header className="relative overflow-hidden bg-[#15213A] pb-20 pt-40 text-[#F7F3EC] sm:pt-44">
-        <div aria-hidden className="pointer-events-none absolute inset-4 border border-[#E6C9A0]/15 sm:inset-6" />
+        <div aria-hidden className="pointer-events-none absolute inset-x-4 bottom-4 top-1.5 border border-[#E6C9A0]/15 sm:inset-x-6 sm:bottom-6 sm:top-2" />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-6 sm:px-10 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-7">
             <Eyebrow light>Free land check</Eyebrow>

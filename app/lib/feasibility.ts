@@ -159,8 +159,9 @@ const REGION_PATTERNS: Record<Exclude<Region, 'open'>, RegExp> = {
 }
 
 function regionFits(m: Mandate, r: Region) {
-  // The solar plant's location is withheld, so it is offered for every region (never placed in one).
-  if (r === 'open' || m.category === 'energy') return true
+  if (r === 'open') return true
+  // Energy assets with a withheld site are offered for every region (never placed in one).
+  if (m.category === 'energy' && /disclosed|withheld/i.test(m.region)) return true
   if (r === 'chennai') return m.region === 'Chennai'
   return REGION_PATTERNS[r].test(`${m.region} ${m.location}`)
 }

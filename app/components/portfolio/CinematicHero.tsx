@@ -56,7 +56,7 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
 
         <motion.div
           style={{ opacity: fade }}
-          className="relative mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-end px-5 pb-10 pt-[120px] text-center sm:px-8 sm:pb-14 lg:justify-center lg:pb-14 lg:pt-[118px]"
+          className="relative mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-end px-5 pb-10 pt-[120px] text-center sm:px-8 sm:pb-14 lg:max-w-7xl lg:justify-center lg:pb-14 lg:pt-[118px]"
         >
           <motion.p
             initial={{ opacity: 0, y: 12 }}
@@ -71,10 +71,10 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
             {MANDATES.length} properties open now<span className="hidden sm:inline">&nbsp;· Tamil Nadu</span>
           </motion.p>
 
-          <h1 className="mx-auto mt-6 [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] lg:mt-7">
-            <span className="block overflow-hidden">
+          <h1 className="mx-auto mt-6 [text-shadow:0_2px_30px_rgba(0,0,0,0.35)] lg:mt-8 lg:flex lg:items-baseline lg:justify-center lg:gap-[0.32em] lg:whitespace-nowrap">
+            <span className="block overflow-hidden lg:pb-2">
               <motion.span
-                className="block font-display text-[2.75rem] font-normal leading-[1.02] tracking-[0.02em] text-[#FBF8F2] min-[380px]:text-[3rem] sm:text-[4rem] lg:text-[4.75rem]"
+                className="block font-display text-[2.75rem] font-normal leading-[1.02] tracking-[0.02em] text-[#FBF8F2] min-[380px]:text-[3rem] sm:text-[4rem] lg:text-[3.6rem] xl:text-[4.9rem] 2xl:text-[5.6rem]"
                 initial={{ y: '105%' }}
                 animate={{ y: 0 }}
                 transition={{ duration: 1.1, ease: EASE, delay: 0.35 }}
@@ -82,9 +82,9 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
                 Land that
               </motion.span>
             </span>
-            <span className="block overflow-hidden pb-1">
+            <span className="block overflow-hidden pb-1 lg:pb-2">
               <motion.span
-                className="block font-serif text-[3.2rem] font-normal italic leading-[1] text-[#EBCB9C] min-[380px]:text-[3.5rem] sm:text-[4.8rem] lg:text-[5.6rem]"
+                className="block font-serif text-[3.2rem] font-normal italic leading-[1] text-[#EBCB9C] min-[380px]:text-[3.5rem] sm:text-[4.8rem] lg:text-[4.3rem] xl:text-[5.85rem] 2xl:text-[6.7rem]"
                 initial={{ y: '105%' }}
                 animate={{ y: 0 }}
                 transition={{ duration: 1.1, ease: EASE, delay: 0.5 }}
@@ -98,7 +98,7 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
             initial={{ y: 10 }}
             animate={{ y: 0 }}
             transition={{ duration: 0.9, ease: EASE, delay: 0.2 }}
-            className="mx-auto mt-5 max-w-[34rem] font-sans text-[16px] leading-[1.65] text-[#F7F3EC]/90 [text-shadow:0_1px_18px_rgba(0,0,0,0.55)] sm:mt-6 sm:max-w-2xl sm:text-[17.5px]"
+            className="mx-auto mt-5 max-w-[34rem] font-sans text-[16px] leading-[1.65] text-[#F7F3EC]/90 [text-shadow:0_1px_18px_rgba(0,0,0,0.55)] sm:mt-6 sm:max-w-2xl sm:text-[17.5px] lg:mt-7 lg:max-w-[58rem] lg:text-[17px] lg:leading-[1.7] xl:max-w-[60rem] xl:text-[19px]"
           >
             Land banks, solar plants, quarries and city property across Tamil Nadu — each represented directly by our desk.
             <span className="hidden sm:inline"> Browse the pipeline, shortlist what fits, and speak to us privately.</span>
@@ -109,7 +109,7 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
             initial={{ opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: EASE, delay: 1 }}
-            className="mx-auto mt-8 w-full max-w-2xl border border-[#E6C9A0]/25 bg-[#0B1220]/55 p-4 backdrop-blur-md sm:p-5"
+            className="mx-auto mt-8 w-full max-w-2xl border border-[#E6C9A0]/25 bg-[#0B1220]/55 p-4 backdrop-blur-md sm:p-5 lg:mt-10 lg:max-w-[52rem] lg:px-8 lg:py-6"
           >
             <p className="font-sans text-[11px] font-semibold uppercase tracking-[0.18em] text-[#D9AE78]">Explore by type</p>
             <div className="mt-3 flex flex-wrap justify-center gap-2">
@@ -144,7 +144,7 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1, ease: EASE, delay: 1.15 }}
-            className="mx-auto mt-9 w-full max-w-2xl sm:mt-10"
+            className="mx-auto mt-9 w-full max-w-2xl sm:mt-10 lg:max-w-[52rem]"
           >
             <dl className="grid grid-cols-3 border-y border-[#E6C9A0]/25 py-5 sm:py-6">
               {[

@@ -45,17 +45,17 @@ void main() {
 
   // Camera: push in (near ground grows more), arc sideways and ease down toward the land
   vec2 c = vec2(0.62, 0.56);
-  float zoom = 1.07 + u * (0.02 + 0.075 * d);
+  float zoom = 1.08 + u * (0.03 + 0.09 * d);
   vec2 pan = vec2(
-    (u - 0.5) * -(0.010 + 0.045 * d),
-    (u - 0.5) *  (0.006 + 0.022 * d)
+    (u - 0.5) * -(0.014 + 0.06 * d),
+    (u - 0.5) *  (0.008 + 0.028 * d)
   );
   vec2 q = c + (uv - c) / zoom + pan;
   q = clamp(q, vec2(0.001), vec2(0.999));
   gl_FragColor = texture2D(tex, q);
 }`
 
-const PERIOD = 26 // seconds for a full out-and-back flight
+const PERIOD = 22 // seconds for a full out-and-back flight
 
 export function HeroDroneMotion({ focusX = 0.62, focusY = 0.5 }: { focusX?: number; focusY?: number }) {
   const holder = useRef<HTMLDivElement>(null)

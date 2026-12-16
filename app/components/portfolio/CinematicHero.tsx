@@ -6,6 +6,7 @@ import Link from 'next/link'
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion'
 import { Grain, EASE } from './primitives'
 import { Button } from '@/components/brand/Button'
+import { HeroDroneMotion } from './HeroDroneMotion'
 import { CATEGORY_LABELS, MANDATES, PORTFOLIO_ACRES, type MandateCategory } from '@/lib/mandates'
 
 const HERO_IMAGE =
@@ -43,6 +44,8 @@ export function CinematicHero({ onListProperty }: { onListProperty: () => void }
             sizes="100vw"
             className="object-cover object-[62%_center] tharaga-grade"
           />
+          {/* Drone-style parallax over the same photograph */}
+          <HeroDroneMotion focusX={0.62} focusY={0.5} />
         </motion.div>
 
         {/* Legibility: a deep wash on the text side and at the base; the light stays on the right */}

@@ -8,11 +8,28 @@ import { Eyebrow, Grain } from '@/components/portfolio/primitives'
 import { ACQUISITION_BRIEFS, CATEGORY_LABELS, MANDATES, PORTFOLIO_ACRES, whatsappLink } from '@/lib/mandates'
 
 export const metadata: Metadata = {
-  title: 'About Us — Founder Nithish R, Chennai',
+  title: 'About Us — Leadership, Chennai',
   description:
-    'Tharaga Estates, founded in Chennai in 2024 by Nithish R, represents owners of land, solar, quarry, commercial and residential property across Tamil Nadu.',
+    'Tharaga Estates, founded in Chennai in 2024 and led by directors Nithish R and Kamesh Raja R, represents owners of land, solar, quarry, commercial and residential property across Tamil Nadu.',
   alternates: { canonical: '/about' },
 }
+
+const LEADERS = [
+  {
+    name: 'Nithish R',
+    role: 'Founder & Director',
+    photo: '/brand/founder-nithish-r-v3.jpg',
+    email: 'nithish@tharaga.in',
+    bio: 'Nithish R founded Tharaga Estates in Chennai in 2024, after a career in business-to-business sales. He built the firm on a simple belief: serious land and property should change hands quietly, through people who understand both the asset and the buyer.',
+  },
+  {
+    name: 'Kamesh Raja R',
+    role: 'Director',
+    photo: '/brand/director-kamesh-raja-r.jpg',
+    email: 'kamesh.raja@tharaga.in',
+    bio: 'Kamesh Raja R is a Director of Tharaga Estates, sharing equal standing in the firm. He brings solar and energy projects to the desk and shares every decision on how the firm represents its owners and buyers.',
+  },
+]
 
 const PRINCIPLES = [
   {
@@ -101,50 +118,67 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* II — Founder */}
+      {/* II — Leadership */}
       <section className="border-y border-[#B0834A]/25 bg-[#EFE8DC] py-20 sm:py-28">
-        <div className="mx-auto grid max-w-7xl gap-12 px-6 sm:px-10 lg:grid-cols-12 lg:items-center lg:gap-16">
-          <figure className="relative mx-auto w-full max-w-sm lg:col-span-5 lg:max-w-none">
-            <span aria-hidden className="absolute -bottom-3 -right-3 hidden h-full w-full border border-[#B0834A]/50 sm:block" />
-            <div className="relative aspect-[4/5] overflow-hidden bg-[#D6CAB5]">
-              <Image
-                src="/brand/founder-nithish-r-v3.jpg"
-                alt="Nithish R, Founder of Tharaga Estates"
-                fill
-                sizes="(min-width:1024px) 40vw, 90vw"
-                className="object-cover"
-              />
+        <div className="mx-auto max-w-7xl px-6 sm:px-10">
+          <div className="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-16">
+            <div className="lg:col-span-6">
+              <Eyebrow numeral="II">Our leadership</Eyebrow>
+              <h2 className="mt-7 text-[#15213A]">
+                <span className="block font-display text-[2.2rem] leading-[1.08] tracking-[0.05em] sm:text-[3.4rem]">Two directors.</span>{' '}
+                <span className="block font-serif text-[2.6rem] font-light italic leading-[1.05] text-[#94643A] sm:text-[3.8rem]">One desk.</span>
+              </h2>
             </div>
-          </figure>
-          <div className="lg:col-span-7">
-            <Eyebrow numeral="II">Our founder</Eyebrow>
-            <h2 className="mt-7 text-[#15213A]">
-              <span className="block font-display text-[2.4rem] leading-[1.08] tracking-[0.05em] sm:text-6xl">Nithish R</span>{' '}
-              <span className="mt-2 block font-serif text-2xl italic text-[#94643A] sm:text-3xl">Founder, Tharaga Estates</span>
-            </h2>
-            <div className="mt-8 max-w-2xl space-y-5 font-serif text-[1.25rem] leading-[1.65] text-[#2E3648] [&_p]:text-[#2E3648]">
-              <p>
-                Nithish R founded Tharaga Estates in Chennai in 2024, after a career in business-to-business sales. He
-                built the firm on a simple belief: serious land and property should change hands quietly, through people
-                who understand both the asset and the buyer.
-              </p>
-              <p>
-                Under his lead, Tharaga represents land banks, solar and energy assets, quarries, commercial buildings and
+            <div className="lg:col-span-6">
+              <p className="max-w-2xl font-serif text-[1.25rem] leading-[1.65] text-[#2E3648]">
+                Under their lead, Tharaga represents land banks, solar and energy assets, quarries, commercial buildings and
                 homes across Tamil Nadu — and takes each one directly to the buyers best placed to act.
               </p>
+              <dl className="mt-8 grid max-w-2xl grid-cols-3 divide-x divide-[#B0834A]/30 border-y border-[#B0834A]/30">
+                {[
+                  { k: 'Founded', v: '2024' },
+                  { k: 'Based in', v: 'Chennai' },
+                  { k: 'Active in', v: 'Tamil Nadu' },
+                ].map((st, i) => (
+                  <div key={st.k} className={`flex flex-col-reverse py-5 ${i === 0 ? 'pr-2.5 sm:pr-5' : 'px-2.5 sm:px-5'}`}>
+                    <dt className="mt-1 font-sans text-[10px] uppercase tracking-[0.18em] text-[#5F6575] sm:text-[10.5px] sm:tracking-[0.2em]">{st.k}</dt>
+                    <dd className="whitespace-nowrap font-display text-[0.95rem] tracking-[0.02em] text-[#15213A] min-[400px]:text-[1.15rem] sm:text-xl xl:text-2xl">{st.v}</dd>
+                  </div>
+                ))}
+              </dl>
             </div>
-            <dl className="mt-10 grid max-w-xl grid-cols-3 divide-x divide-[#B0834A]/30 border-y border-[#B0834A]/30">
-              {[
-                { k: 'Founded', v: '2024' },
-                { k: 'Based in', v: 'Chennai' },
-                { k: 'Active in', v: 'Tamil Nadu' },
-              ].map((s, i) => (
-                <div key={s.k} className={`flex flex-col-reverse py-5 ${i === 0 ? 'pr-4' : 'px-4'}`}>
-                  <dt className="mt-1 font-sans text-[10.5px] uppercase tracking-[0.2em] text-[#5F6575]">{s.k}</dt>
-                  <dd className="font-display text-xl tracking-[0.04em] text-[#15213A] sm:text-2xl">{s.v}</dd>
+          </div>
+
+          <div className="mt-16 grid gap-14 sm:mt-20 md:grid-cols-2 md:gap-10 lg:gap-16">
+            {LEADERS.map(l => (
+              <article key={l.name} className="group">
+                <figure className="relative mx-auto w-full max-w-md md:max-w-none">
+                  <span aria-hidden className="absolute -bottom-3 -right-3 hidden h-full w-full border border-[#B0834A]/50 transition-transform duration-700 group-hover:translate-x-1 group-hover:translate-y-1 sm:block" />
+                  <div className="relative aspect-[4/5] overflow-hidden bg-[#D6CAB5]">
+                    <Image
+                      src={l.photo}
+                      alt={`${l.name}, ${l.role} of Tharaga Estates`}
+                      fill
+                      sizes="(min-width:768px) 45vw, 90vw"
+                      className="object-cover transition-transform duration-[1200ms] ease-out group-hover:scale-[1.03]"
+                    />
+                  </div>
+                </figure>
+                <div className="mx-auto mt-9 max-w-md md:max-w-none">
+                  <h3 className="text-[#15213A]">
+                    <span className="block font-display text-[2rem] leading-[1.1] tracking-[0.05em] sm:text-[2.5rem]">{l.name}</span>
+                    <span className="mt-1.5 block font-serif text-[1.45rem] italic text-[#94643A] sm:text-[1.6rem]">{l.role}, Tharaga Estates</span>
+                  </h3>
+                  <p className="mt-5 font-serif text-[1.18rem] leading-[1.65] text-[#2E3648]">{l.bio}</p>
+                  <a
+                    href={`mailto:${l.email}`}
+                    className="mt-6 inline-flex items-center gap-2 border-b border-[#B0834A]/50 pb-1 font-sans text-[13.5px] tracking-[0.04em] text-[#15213A] transition-colors hover:border-[#15213A] hover:text-[#15213A]"
+                  >
+                    {l.email}
+                  </a>
                 </div>
-              ))}
-            </dl>
+              </article>
+            ))}
           </div>
         </div>
       </section>
